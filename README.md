@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Benjamín Torres
 
-<!--
-**btorresdiezgomez/btorresdiezgomez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I study **Digital Business at Universidad de San Andrés** in Argentina. I’m interested in product management and UX, especially how small design decisions affect the way people use an app.
 
-Here are some ideas to get you started:
+## Featured project · Lumière Rouge
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A social mobile app I built for my Programming II course. Users can sign in, browse a live feed, like posts, leave comments and visit profiles.
+
+- **Navigation** · I combined tabs for the main sections with a stack for deeper screens, so users can open a detail view and go back.
+- **Live updates** · I used Firestore to keep the feed up to date without a manual refresh.
+- **Product question** · How easy is it to join a conversation? I’d test this by watching first-time users find a post and leave their first comment.
+
+## Beyond the app
+
+At the university’s admissions office, I built a Google Sheets inventory tracker so the team could check where materials were stored, how many were available and when each count was last verified.
+
+## Tools
+
+⚛️ React Native &nbsp; · &nbsp; 📱 Expo &nbsp; · &nbsp; 🔥 Firebase / Firestore &nbsp; · &nbsp; 🎨 Figma &nbsp; · &nbsp; 📊 Google Sheets
